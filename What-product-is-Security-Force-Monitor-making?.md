@@ -1,6 +1,6 @@
 # The Product is … 
 
-This product is a publicly-accessible website that provides data about commanders and other personnel, command chains and other linkages, locations and geographical areas of responsibility of police, military and other state security forces from different countries all tracked through time using public and open sources. It is also a research tool for Security Force Monitor, and the first of a set of products and tools that Security Force Monitor may create in pursuit of its mission
+This product is a publicly-accessible website that provides data about commanders and other personnel, command chains and other linkages, locations and geographical areas of responsibility of police, military and other state security forces from different countries all tracked through time using public and open sources. It is also a research tool for Security Force Monitor, and the first of a set of products and tools that Security Force Monitor may create in pursuit of its mission.
 
 # The Product is built to serve three main user groups…
 
@@ -118,3 +118,37 @@ In addition to things a guest and staff researcher needs to do, an administrator
 * Indexable, archivable content: The Product is a public resource built with philanthropic resource. Its content should be indexed by search engines and online archiving systems.
 * Takes advantage of machine cognition: The Product will make smart use of machine-assisted research techniques, progressively incorporating them into the process of expand and maintain its content, and in providing analysis for its users.
 * “Friendly” to low bandwidth: Guests with limited connectivity should be able to use the site to answer basic research questions
+
+# Development roadmap
+The development of The Product starts from the initial cut on the “CMS” and May 2017’s round of user research. Much of the functionality is already present in the product so far, and many of our initial needs are to do with improving the layout. 
+
+## Chunk 1: reboot and re-release
+
+The vision for this chunk of work is to consolidate the strands of work (“CMS”, “Frontend”, “API”) into a single platform which provides what guests and the SFM team need. It’s focussed on putting out a far simpler version of the tool for guests to use, for us to crunch data into: 
+
+* Alterations to site structure, navigation and visual look/feel
+* Updates to search and filter views, introducing more facets and a time-bounded search (specific date ranges, and timeframe - “last month”)
+* Redesigned record views presenting key record information, and incorporating simple map and ‘line of sight’ chart, and simple “all sources” section (rather than per data value)
+* Incorporation of basic in-line help functions for guests
+* Alteration of data model to render sources a distinct entity in the database
+* Improved and expanded data entry wizard, including absurdity checks, methods for adding and checking geographies, and  fuzzy (probabilistic?) data validation checks to reduce possibility of entering duplicate persons and organizations
+* Data export functions for guest users
+* Introduction of user permission model and basic capability grouping for guests, staff researchers and administrators
+* For administrators, basic visibility controls for datapoints: publish, unpublish
+* Incorporation of non-data pages into the site, such as explanatory panels, FAQs, Support.
+
+## Chunk 2: feature extension
+
+This vision for this chunk of work is to refine the user experience, introducing betters ways for guests to examine the integrity of information (sources, confidences), arranging data ad-hoc ways and pushing info towards guests:
+
+* UX improvements regarding how users view and access data quality and integrity information (source and confidence toggles)
+* Improved timestamped user action logging functions (create, update records etc) that is searchable by staff researchers and administrator
+* Development of “collection” feature to enable guests to make ad-hoc groupings of data and be alerted when those data-points have been updated (a notification system)
+* Improvements to display of data, including a map view for collections of data
+* Development of review functionality for data entry, including a “four eyes” system for all data
+* Update to data entry process to make an archive of sources, which is hosted on The Product, but will initially not be available to guests.
+* Archive of all sources, integrated into web product, searchable by both metadata and links to data-points
+
+## Chunk 3: machine-enhancement
+
+This chunk is mostly _to be decided_ and as at July 2017, Security Force Monitor is exploring the use of NLP and entity relation techniques to assist with data creation. This vision for this chunk is the incorporation of of machine-enhanced research workflows, and relevant features for inclusion in The Product.
