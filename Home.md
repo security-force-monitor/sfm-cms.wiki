@@ -1,3 +1,4 @@
 # Product Artefacts
 
  * [What product is Security Force Monitor making? - product description, use cases and requirements](https://github.com/security-force-monitor/sfm-cms/wiki/What-is-this-Product%3F)
+ * [Data legibility and interface challenges](https://github.com/security-force-monitor/sfm-cms/wiki/Data-legibility-and-interface-challenges)
