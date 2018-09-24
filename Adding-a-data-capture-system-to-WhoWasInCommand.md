@@ -90,9 +90,6 @@ As a reminder, the system roles are:
 We sketched out the ideas below as a [*live interactive using
 Moqups*](https://app.moqups.com/tom@securityforcemonitor.org/4YZ80oJfVK/view/page/af101deb3).
 
-
-=
-
 Our proposed solution
 =====================
 
@@ -115,9 +112,6 @@ and user interface. It is based on the following six function sets:
 
 -   Accessing data for use in other tools through daily and on-demand
  complete data dumps.
-
-
--
 
 Expose sources and locations as freestanding entities
 -----------------------------------------------------
@@ -179,29 +173,24 @@ An Administrator gains all the above capabilities of a Staff Researcher.
 
 ### Example screen 1: looking at a source, the records, and values it evidences
 
-![](media/image16.png){width="4.859375546806649in" height="2.1875in"}
+![](https://securityforcemonitor.org/wp-content/uploads/2018/09/10000201000002EF00000293C4E0A815F8E5AAD3.png)
 
 A [*live version is
 here*](https://app.moqups.com/tom@securityforcemonitor.org/4YZ80oJfVK/view/page/ae6626e0e).
 
 ### Example screen 2: searching for a source
 
-![](media/image13.png){width="5.296875546806649in"
-height="4.273832020997375in"}
+![](https://securityforcemonitor.org/wp-content/uploads/2018/09/1000020100000279000001FF825631942D56D453.png)
 
 The [*live version of this page is
 here*](https://app.moqups.com/tom@securityforcemonitor.org/4YZ80oJfVK/view/page/a36ea09a0).
 
 ### Example screen 3: finding an OSM object, and making it a “Location” that can be linked to other records
 
-![](media/image14.png){width="4.973958880139983in"
-height="3.8580063429571303in"}
+![](https://securityforcemonitor.org/wp-content/uploads/2018/09/10000201000002BC0000021F7A3B3C7C88269486.png)
 
 The [*live version of this screen is
 here*](https://app.moqups.com/tom@securityforcemonitor.org/4YZ80oJfVK/view/page/a57146d2f).
-
-
--
 
 Manually choose and link entities rather than use a single, integrated workflow
 -------------------------------------------------------------------------------
@@ -210,12 +199,7 @@ In exposing sources and locations as building blocks, we propose a data
 creation workflow that is based on wiring these together dynamically.
 For example:
 
- Staff Researchers discover a new commander for an existing
- organization. They first add the relevant sources into WWIC, then
- create a new person record. They they create a “new post” for that
- person, linking the person to the relevant organization. Throughout,
- they use the Source Picker (about which more below) to associate the
- right source(s) the right data points(s).
+> Staff Researchers discover a new commander for an existing organization. They first add the relevant sources into WWIC, then create a new person record. They they create a “new post” for that person, linking the person to the relevant organization. Throughout, they use the Source Picker (about which more below) to associate the right source(s) the right data points(s).
 
 A Guest has no new capabilities as a result of this.
 
@@ -239,16 +223,14 @@ the data creation process as we use it.
 
 ### Example screen 4: choosing and editing a relationship between one organization and another, and choosing the right sources to evidence it
 
-![](media/image12.png){width="4.947916666666667in"
-height="7.197916666666667in"}
+![](https://securityforcemonitor.org/wp-content/uploads/2018/09/10000201000001F50000032A984B36FB9F4DD15F.png)
 
 A [*live version of this screen is
 here*](https://app.moqups.com/tom@securityforcemonitor.org/4YZ80oJfVK/view/page/ab222832b).
 
 ### Example screen 5: choosing and editing a Person’s postings
 
-![](media/image17.png){width="4.895833333333333in"
-height="7.229166666666667in"}
+![](https://securityforcemonitor.org/wp-content/uploads/2018/09/10000201000001D6000002B63F516C093E06BB2C.png)
 
 A [*live version of this screen is
 here*](https://app.moqups.com/tom@securityforcemonitor.org/4YZ80oJfVK/view/page/a21022393).
@@ -282,7 +264,7 @@ An Administrator gains all the above capabilities of a Staff Researcher.
 
 ### Example screen 6: choosing which sources to link to values in the “Other names” field of a Person record
 
-### ![](media/image15.png){width="5.197916666666667in" height="6.875in"}
+![](https://securityforcemonitor.org/wp-content/uploads/2018/09/10000201000001F3000002948B3AA1A5519CE83C.png
 
 The Source Picker is ~~ripped off entirely from~~ inspired by the song
 lyrics annotation widget on Genius.com
@@ -320,7 +302,7 @@ An Administrator gains all the capabilities of a Staff Researcher above.
 
 ### Example screen 7: versioning for a person record
 
-![](media/image18.png){width="4.84375in" height="5.489583333333333in"}
+![](https://securityforcemonitor.org/wp-content/uploads/2018/09/10000201000001D10000020FAA50F6B49D8F3F45.png
 
 This is copied verbatim from the version system in use on Democracy
 Club’s election candidate database
@@ -330,9 +312,6 @@ simple diff between versions. A [*live version of how we imagine this
 screen working is
 here*](https://app.moqups.com/tom@securityforcemonitor.org/4YZ80oJfVK/view/page/a056a2956)
 (scroll to bottom to view).
-
-
--
 
 A simple reviewing and publishing system
 ----------------------------------------
@@ -364,12 +343,9 @@ Staff Researchers should be able to:
 An Administrator gains all the capabilities of a Staff Researcher as
 outlined above.
 
-### 
-
 ### Example screen 8: Review status, publication and trash settings on a record
 
-![](media/image10.png){width="3.901042213473316in"
-height="1.2866885389326335in"}
+![](https://securityforcemonitor.org/wp-content/uploads/2018/09/10000201000001DC0000009D4B01A22A25554B5F.png)
 
 This is inspired by the “Danger Zone” in Github’s repository settings.
 This widget [*can be seen live on this
@@ -378,8 +354,7 @@ page*](https://app.moqups.com/tom@securityforcemonitor.org/4YZ80oJfVK/view/page/
 
 ### Example screen 9: A dashboard showing a logged-in user records that have been created, updated or flagged for review
 
-![](media/image11.png){width="4.498353018372703in"
-height="4.817708880139983in"}
+![](https://securityforcemonitor.org/wp-content/uploads/2018/09/10000201000001ED00000238EC632FD89B964211.png)
 
 A [*live version of this screen can be found
 here*](https://app.moqups.com/tom@securityforcemonitor.org/4YZ80oJfVK/view/page/a0e504b7a).
