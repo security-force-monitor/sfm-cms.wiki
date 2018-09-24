@@ -2,12 +2,12 @@
 
 By tlongers on 20180328 for the DataMade crew
 
+*Note: in the original version of this document, we linked to live wireframes in Moqups. Here, though, we have linked to PDF containing the wireframes.*
 
 Topline
 =======
 
-Description and wireframes for the continued development of a data
-creation process within WhoWasInCommand.
+Description and wireframes for the continued development of a data creation process within WhoWasInCommand.
 
 The problem
 ===========
@@ -87,8 +87,7 @@ As a reminder, the system roles are:
 
 ### Wireframes
 
-We sketched out the ideas below as a [*live interactive using
-Moqups*](https://app.moqups.com/tom@securityforcemonitor.org/4YZ80oJfVK/view/page/af101deb3).
+We sketched out the ideas below as a live interactive on Moqups ([the PDF of which can be downloaded from the Security Force Monitor website](https://securityforcemonitor.org/wp-content/uploads/2018/09/data-entry-ui.pdf))
 
 Our proposed solution
 =====================
@@ -175,22 +174,19 @@ An Administrator gains all the above capabilities of a Staff Researcher.
 
 ![](https://securityforcemonitor.org/wp-content/uploads/2018/09/10000201000002EF00000293C4E0A815F8E5AAD3.png)
 
-A [*live version is
-here*](https://app.moqups.com/tom@securityforcemonitor.org/4YZ80oJfVK/view/page/ae6626e0e).
+A full mockup of this page can be found in this [PDF containing wireframes for these proposed improvements](https://securityforcemonitor.org/wp-content/uploads/2018/09/data-entry-ui.pdf).
 
 ### Example screen 2: searching for a source
 
 ![](https://securityforcemonitor.org/wp-content/uploads/2018/09/1000020100000279000001FF825631942D56D453.png)
 
-The [*live version of this page is
-here*](https://app.moqups.com/tom@securityforcemonitor.org/4YZ80oJfVK/view/page/a36ea09a0).
+A full mockup of this page can be found in this [PDF containing wireframes for these proposed improvements](https://securityforcemonitor.org/wp-content/uploads/2018/09/data-entry-ui.pdf).
 
 ### Example screen 3: finding an OSM object, and making it a “Location” that can be linked to other records
 
 ![](https://securityforcemonitor.org/wp-content/uploads/2018/09/10000201000002BC0000021F7A3B3C7C88269486.png)
 
-The [*live version of this screen is
-here*](https://app.moqups.com/tom@securityforcemonitor.org/4YZ80oJfVK/view/page/a57146d2f).
+A full mockup of this page can be found in this [PDF containing wireframes for these proposed improvements](https://securityforcemonitor.org/wp-content/uploads/2018/09/data-entry-ui.pdf).
 
 Manually choose and link entities rather than use a single, integrated workflow
 -------------------------------------------------------------------------------
@@ -225,15 +221,13 @@ the data creation process as we use it.
 
 ![](https://securityforcemonitor.org/wp-content/uploads/2018/09/10000201000001F50000032A984B36FB9F4DD15F.png)
 
-A [*live version of this screen is
-here*](https://app.moqups.com/tom@securityforcemonitor.org/4YZ80oJfVK/view/page/ab222832b).
+A full mockup of this page can be found in this [PDF containing wireframes for these proposed improvements](https://securityforcemonitor.org/wp-content/uploads/2018/09/data-entry-ui.pdf).
 
 ### Example screen 5: choosing and editing a Person’s postings
 
 ![](https://securityforcemonitor.org/wp-content/uploads/2018/09/10000201000001D6000002B63F516C093E06BB2C.png)
 
-A [*live version of this screen is
-here*](https://app.moqups.com/tom@securityforcemonitor.org/4YZ80oJfVK/view/page/a21022393).
+A full mockup of this page can be found in this [PDF containing wireframes for these proposed improvements](https://securityforcemonitor.org/wp-content/uploads/2018/09/data-entry-ui.pdf).
 
 Use of a “Source Picker” to link/de-link existing sources with specific data points
 -----------------------------------------------------------------------------------
@@ -264,13 +258,13 @@ An Administrator gains all the above capabilities of a Staff Researcher.
 
 ### Example screen 6: choosing which sources to link to values in the “Other names” field of a Person record
 
-![](https://securityforcemonitor.org/wp-content/uploads/2018/09/10000201000001F3000002948B3AA1A5519CE83C.png
+![](https://securityforcemonitor.org/wp-content/uploads/2018/09/10000201000001F3000002948B3AA1A5519CE83C.png)
 
 The Source Picker is ~~ripped off entirely from~~ inspired by the song
 lyrics annotation widget on Genius.com
-([*example*](https://genius.com/13394972)). A [*live version of this
-screen is
-here*](https://app.moqups.com/tom@securityforcemonitor.org/4YZ80oJfVK/view/page/a47f9b4e9).
+([*example*](https://genius.com/13394972)).
+
+A full mockup of this page can be found in this [PDF containing wireframes for these proposed improvements](https://securityforcemonitor.org/wp-content/uploads/2018/09/data-entry-ui.pdf).
 
 Version control to improve provenance
 -------------------------------------
@@ -308,10 +302,9 @@ This is copied verbatim from the version system in use on Democracy
 Club’s election candidate database
 ([*example*](https://candidates.democracyclub.org.uk/person/1120/jeremy-corbyn)).
 It provides a full JSON-formatted version of the record, along with a
-simple diff between versions. A [*live version of how we imagine this
-screen working is
-here*](https://app.moqups.com/tom@securityforcemonitor.org/4YZ80oJfVK/view/page/a056a2956)
-(scroll to bottom to view).
+simple diff between versions. 
+
+A full mockup of this page can be found in this [PDF containing wireframes for these proposed improvements](https://securityforcemonitor.org/wp-content/uploads/2018/09/data-entry-ui.pdf).
 
 A simple reviewing and publishing system
 ----------------------------------------
@@ -348,16 +341,14 @@ outlined above.
 ![](https://securityforcemonitor.org/wp-content/uploads/2018/09/10000201000001DC0000009D4B01A22A25554B5F.png)
 
 This is inspired by the “Danger Zone” in Github’s repository settings.
-This widget [*can be seen live on this
-page*](https://app.moqups.com/tom@securityforcemonitor.org/4YZ80oJfVK/view/page/a056a2956)
-(and on any record page, when being edited).
+
+A full mockup of the source widget can be found in this [PDF containing wireframes for these proposed improvements](https://securityforcemonitor.org/wp-content/uploads/2018/09/data-entry-ui.pdf).
 
 ### Example screen 9: A dashboard showing a logged-in user records that have been created, updated or flagged for review
 
 ![](https://securityforcemonitor.org/wp-content/uploads/2018/09/10000201000001ED00000238EC632FD89B964211.png)
 
-A [*live version of this screen can be found
-here*](https://app.moqups.com/tom@securityforcemonitor.org/4YZ80oJfVK/view/page/a0e504b7a).
+A full mockup of this page can be found in this [PDF containing wireframes for these proposed improvements](https://securityforcemonitor.org/wp-content/uploads/2018/09/data-entry-ui.pdf).
 
 Daily and on demand complete data dumps
 ---------------------------------------
