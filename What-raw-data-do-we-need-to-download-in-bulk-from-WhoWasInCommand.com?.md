@@ -16,6 +16,8 @@
 
 `Organization:Name`
 
+`Organization:UUID`
+
 `Organization:other_names`
 
 `Organization:date_first_cited`
@@ -36,6 +38,8 @@
 
 `Organization:Name`
 
+`Organization:UUID`
+
 `Organization:other_names`
 
 `Organization:date_first_cited`
@@ -47,6 +51,8 @@
 `Organization:open_ended? Y/N/E`
 
 `OrganizationOrganization:parent_id`
+
+`OrganizationOrganization:UUID`
 
 `OrganizationOrganization:classification`
 
@@ -68,6 +74,8 @@
 
 `Organization:Name`
 
+``Organization:UUID`
+
 `Organization:other_names`
 
 `Organization:date_first_cited`
@@ -79,6 +87,8 @@
 `Organization:open_ended? Y/N/E`
 
 `OrganizationMembership:member_id`
+
+`OrganizationMembership:UUID`
 
 `Date of first citation for OrganizationMembership:member_id`
 
@@ -97,6 +107,8 @@
 `Organization:classification`
 
 `Organization:Name`
+
+`Organization:UUID`
 
 `Organization:other_names`
 
@@ -140,6 +152,8 @@
 
 `Organization:Name`
 
+`Organization:UUID`
+
 `Organization:other_names`
 
 `Organization:date_first_cited`
@@ -174,6 +188,8 @@
 
 `Organization:Name`
 
+`Organization:UUID`
+
 `Organization:other_names`
 
 `Organization:date_first_cited`
@@ -183,6 +199,10 @@
 `Organization:date_last_cited`
 
 `Organization:open_ended? Y/N/E`
+
+`Person: Name`
+
+`Person: UUID`
 
 `Person: Aliases or alternative spellings (semi-colon separated)`
 
@@ -228,11 +248,15 @@ Note A persons' postings will be grouped per the SFM structure, with distinct ro
 
 `Person: Name`
 
+`Person: UUID`
+
 `Person: Aliases or alternative spellings (semi-colon separated)`
 
 `Person: division_id`
 
 `Person: Organization`
+
+`Person: Organization UUID`
 
 `Person: Role`
 
@@ -296,11 +320,11 @@ Note A persons' postings will be grouped per the SFM structure, with distinct ro
 
 `Source: Access date`
 
-`Source: pages`
+`Source: Pages`
 
 `Source: URL`
 
-`Source: Srchive URL`
+`Source: Archive URL`
 
 `Source: Publication`
 
