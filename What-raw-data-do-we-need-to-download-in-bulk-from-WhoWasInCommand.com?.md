@@ -26,6 +26,8 @@
 
 `Organization:open_ended? Y/N/E`
 
+`Organization: Notes`
+
 ## Organizations: Parentage
 
 `Organization division_id`
@@ -56,6 +58,8 @@
 
 `OrganizationOrganization:open_ended`
 
+`Organization: Notes`
+
 ## Organizations: Memberships
 
 `Organization division_id`
@@ -83,6 +87,8 @@
 `Date of last citation for OrganizationMembership:member_id`
 
 `end date of OrganizationMembership? Y/N`
+
+`Organization: Notes`
 
 ## Organizations: Sites
 
@@ -122,6 +128,8 @@
 
 `OrganizationSite:open_ended (Y/N/E)`
 
+`Organization: Notes`
+
 ## Organization: Area of Operations
 
 `Organization division_id`
@@ -153,6 +161,8 @@
 `Date of last citation for area of operations`
 
 `Assume Area of Operations to Current Date? (Y/N/E)`
+
+`Organization: Notes`
 
 ## Organizations: Personnel
 
@@ -207,6 +217,8 @@
 `Person: End date? (Y/N)`
 
 `Person: Context for end date`
+
+`Person: Notes`
 
 ## Person: full career histories
 
@@ -267,6 +279,8 @@ Note A persons' postings will be grouped per the SFM structure, with distinct ro
 `Person: Headshot`
 
 `Person: Wikipedia Page`
+
+`Person: Notes`
 
 ## All sources
 
