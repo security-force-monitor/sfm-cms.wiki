@@ -13,3 +13,5 @@
   * [Download data capture system wireframes as a PDF](https://securityforcemonitor.org/wp-content/uploads/2018/09/data-entry-ui.pdf)
 
 * [Note: Data integrity systems for WhoWasInCommand.com](https://github.com/security-force-monitor/sfm-cms/wiki/Note:-Data-integrity-systems-for-WhoWasInCommand.com)
+
+* [What raw data do we need to download in bulk from WhoWasInCommand.com?](https://github.com/security-force-monitor/sfm-cms/wiki/What-raw-data-can-we-get-out-WhoWasInCommand%3F)
