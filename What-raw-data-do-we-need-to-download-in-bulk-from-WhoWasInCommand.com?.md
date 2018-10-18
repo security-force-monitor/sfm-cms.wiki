@@ -108,6 +108,8 @@
 
 `Organization:open_ended? Y/N/E`
 
+`Organization: Headquarters (Barracks, Base, Physical Asset)`
+
 `Site: Exact Location - Longitude or OSM Node Name`
 
 `Site: Exact Location - Latitude or OSM Node ID`
