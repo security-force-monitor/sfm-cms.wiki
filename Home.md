@@ -14,4 +14,4 @@
 
 * [Note: Data integrity systems for WhoWasInCommand.com](https://github.com/security-force-monitor/sfm-cms/wiki/Note:-Data-integrity-systems-for-WhoWasInCommand.com)
 
-* [What raw data do we need to download in bulk from WhoWasInCommand.com?](https://github.com/security-force-monitor/sfm-cms/wiki/What-raw-data-can-we-get-out-WhoWasInCommand%3F)
+* [What raw data do we need to download in bulk from WhoWasInCommand.com?](https://github.com/security-force-monitor/sfm-cms/wiki/What-raw-data-do-we-need-to-download-in-bulk-from-WhoWasInCommand.com%3F)
